@@ -1,0 +1,30 @@
+
+# INVENSTORY!
+
+### Smart Inventory Management and Financial Ratio Tracker
+
+INVENSTORY! is an Android-based inventory management application designed to help microenterprises monitor their inventory records and calculate inventory costs.
+
+## Features
+
+- Inventory recording
+- Stock monitoring
+- Low-stock notifications
+- FIFO inventory costing
+- Weighted Average Cost (WAC)
+- Cost of Goods Sold (COGS)
+- Ending inventory calculation
+- Selling expense monitoring
+- Accounts receivable tracking
+- Financial ratio calculations
+
+## Technology
+
+- Kotlin
+- Android Studio
+- Jetpack Compose
+- Room Database
+
+## Purpose
+
+To provide microenterprises with an accessible tool for improving inventory management and operational efficiency.
